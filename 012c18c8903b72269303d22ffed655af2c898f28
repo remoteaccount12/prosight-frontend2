@@ -1,0 +1,29 @@
+webassure/embed_update/databricks_reader.py
+  ca88dcf9d899b645 20-24,27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.0.24",
+  "base_commit_sha": "012c18c8903b72269303d22ffed655af2c898f28",
+  "prompts": {
+    "ca88dcf9d899b645": {
+      "agent_id": {
+        "tool": "DeputyDev",
+        "id": "356074",
+        "model": "CLAUDE_4_POINT_5_SONNET"
+      },
+      "human_author": "unknown",
+      "messages": [
+        {
+          "type": "assistant",
+          "text": "Changes made via DeputyDev VS Code extension",
+          "timestamp": "2025-12-29T08:33:31.285Z"
+        }
+      ],
+      "total_additions": 6,
+      "total_deletions": 1,
+      "accepted_lines": 6,
+      "overriden_lines": 0
+    }
+  }
+}
