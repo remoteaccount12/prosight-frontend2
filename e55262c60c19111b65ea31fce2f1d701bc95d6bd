@@ -1,0 +1,31 @@
+webassure/embed_update/utils.py
+  ca88dcf9d899b645 12
+webassure/embed_update/config.py
+  ca88dcf9d899b645 58,60,75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.0.24",
+  "base_commit_sha": "e55262c60c19111b65ea31fce2f1d701bc95d6bd",
+  "prompts": {
+    "ca88dcf9d899b645": {
+      "agent_id": {
+        "tool": "DeputyDev",
+        "id": "356074",
+        "model": "CLAUDE_4_POINT_5_SONNET"
+      },
+      "human_author": "unknown",
+      "messages": [
+        {
+          "type": "assistant",
+          "text": "Changes made via DeputyDev VS Code extension",
+          "timestamp": "2025-12-29T10:43:34.140Z"
+        }
+      ],
+      "total_additions": 34,
+      "total_deletions": 31,
+      "accepted_lines": 4,
+      "overriden_lines": 0
+    }
+  }
+}

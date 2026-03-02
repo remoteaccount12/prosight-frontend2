@@ -1,0 +1,100 @@
+webassure/output_formatter.py
+  306d271b228288df 220
+  87e166f2443d2aaf 181,196-197
+  aea477408c6c68d7 147,149,163,179,184,191-195,199-200,204-206,208-209,221-226,229,232
+webassure/sku_pack_form_resolver.py
+  c162abb0b5ae18ca 1-101
+webassure/config/field_prompt.yaml
+  f8a42da1f2a9a15e 407-414,416-435,564-589,595-622,628-650,656-679,685-706,712-737,743-744,746-769,775-798,812-837,843-863,865-951,957-978,984-985,987-1014,1020-1046,1144-1170,1240,1243-1244,1246-1273
+  a195e2520f6383d5 36-39,41-56
+webassure/new_sku_creator.py
+  c162abb0b5ae18ca 6-7
+webassure/content_format_selector.py
+  306d271b228288df 68-70,80-82,91-94
+  a195e2520f6383d5 321-325
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.4",
+  "base_commit_sha": "e6f8a03860fa40e406f8aca4eb1637a081acb66e",
+  "prompts": {
+    "306d271b228288df": {
+      "agent_id": {
+        "tool": "DeputyDev",
+        "id": "381875",
+        "model": "OPENROUTER_CLAUDE_4_POINT_5_HAIKU"
+      },
+      "human_author": "unknown",
+      "messages": [],
+      "total_additions": 36,
+      "total_deletions": 62,
+      "accepted_lines": 13,
+      "overriden_lines": 0
+    },
+    "87e166f2443d2aaf": {
+      "agent_id": {
+        "tool": "DeputyDev",
+        "id": "381796",
+        "model": "OPENROUTER_CLAUDE_4_POINT_5_HAIKU"
+      },
+      "human_author": "unknown",
+      "messages": [],
+      "total_additions": 42,
+      "total_deletions": 38,
+      "accepted_lines": 3,
+      "overriden_lines": 1
+    },
+    "a195e2520f6383d5": {
+      "agent_id": {
+        "tool": "DeputyDev",
+        "id": "381915",
+        "model": "OPENROUTER_CLAUDE_4_POINT_5_HAIKU"
+      },
+      "human_author": "unknown",
+      "messages": [],
+      "total_additions": 28,
+      "total_deletions": 6,
+      "accepted_lines": 27,
+      "overriden_lines": 1
+    },
+    "aea477408c6c68d7": {
+      "agent_id": {
+        "tool": "DeputyDev",
+        "id": "381977",
+        "model": "OPENROUTER_CLAUDE_4_POINT_5_HAIKU"
+      },
+      "human_author": "unknown",
+      "messages": [],
+      "total_additions": 80,
+      "total_deletions": 95,
+      "accepted_lines": 42,
+      "overriden_lines": 1
+    },
+    "c162abb0b5ae18ca": {
+      "agent_id": {
+        "tool": "DeputyDev",
+        "id": "382299",
+        "model": "OPENROUTER_CLAUDE_4_POINT_5_HAIKU"
+      },
+      "human_author": "unknown",
+      "messages": [],
+      "total_additions": 103,
+      "total_deletions": 2,
+      "accepted_lines": 103,
+      "overriden_lines": 0
+    },
+    "f8a42da1f2a9a15e": {
+      "agent_id": {
+        "tool": "DeputyDev",
+        "id": "381861",
+        "model": "OPENROUTER_CLAUDE_4_POINT_5_HAIKU"
+      },
+      "human_author": "unknown",
+      "messages": [],
+      "total_additions": 592,
+      "total_deletions": 205,
+      "accepted_lines": 525,
+      "overriden_lines": 2
+    }
+  }
+}
