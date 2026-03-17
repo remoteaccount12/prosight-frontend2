@@ -1,0 +1,121 @@
+webassure/db/input_data_fetcher.py
+  7dbbe0a3bb89f169 1-215
+webassure/config/vector_indexes.yaml
+  92cfb48807f49ea3 1-24,26-37,39-48,50-59,61-68,70-78,80-87,89-96,98-105,107-112,121-123,125-135,137-149
+wa_evaluator/.gitignore
+  5f88c3d5597e8e91 1-55
+webassure/main.py
+  7dbbe0a3bb89f169 210,212-218,220,243,248,252-253,281-284,286,292-296,298-304,548-555
+  b0a8bd53421edc6f 372-383,391-393,400-405,414,418-444,462-510
+wa_evaluator/setup.sh
+  5f88c3d5597e8e91 1-113
+webassure/product_selector.py
+  e94fa37ea79be0e0 5
+webassure/pyproject.toml
+  92cfb48807f49ea3 27,29-30,33-37
+webassure/entity_resolution.py
+  e94fa37ea79be0e0 22
+webassure/config/settings.py
+  92cfb48807f49ea3 198-273
+wa_evaluator/requirements.txt
+  5f88c3d5597e8e91 1-27
+webassure/new_sku_creator.py
+  e94fa37ea79be0e0 3
+wa_evaluator/.env.example
+  5f88c3d5597e8e91 1-17
+webassure/vector_db/databricks_client.py
+  92cfb48807f49ea3 1-426
+wa_evaluator/databricks_webassure_pipeline.py
+  92cfb48807f49ea3 1-497
+webassure/vector_db/__init__.py
+  92cfb48807f49ea3 1-13
+webassure/sku_selector.py
+  e94fa37ea79be0e0 3
+wa_evaluator/process_skus_pipeline.py
+  5f88c3d5597e8e91 1-433
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.7",
+  "base_commit_sha": "1a626eb32f9023f65b1557fd2906535a32d5f7c9",
+  "prompts": {
+    "5f88c3d5597e8e91": {
+      "agent_id": {
+        "tool": "DeputyDev",
+        "id": "395328",
+        "model": "AUTO"
+      },
+      "human_author": "unknown",
+      "messages": [],
+      "total_additions": 645,
+      "total_deletions": 0,
+      "accepted_lines": 645,
+      "overriden_lines": 0
+    },
+    "7dbbe0a3bb89f169": {
+      "agent_id": {
+        "tool": "DeputyDev",
+        "id": "393138",
+        "model": "AUTO"
+      },
+      "human_author": "unknown",
+      "messages": [],
+      "total_additions": 729,
+      "total_deletions": 111,
+      "accepted_lines": 645,
+      "overriden_lines": 10
+    },
+    "92cfb48807f49ea3": {
+      "agent_id": {
+        "tool": "DeputyDev",
+        "id": "395402",
+        "model": "AUTO"
+      },
+      "human_author": "unknown",
+      "messages": [],
+      "total_additions": 1684,
+      "total_deletions": 243,
+      "accepted_lines": 1429,
+      "overriden_lines": 18
+    },
+    "b0a8bd53421edc6f": {
+      "agent_id": {
+        "tool": "DeputyDev",
+        "id": "396494",
+        "model": "AUTO"
+      },
+      "human_author": "unknown",
+      "messages": [],
+      "total_additions": 508,
+      "total_deletions": 42,
+      "accepted_lines": 463,
+      "overriden_lines": 1
+    },
+    "d6b1bb51bc5211e0": {
+      "agent_id": {
+        "tool": "DeputyDev",
+        "id": "395992",
+        "model": "AUTO"
+      },
+      "human_author": "unknown",
+      "messages": [],
+      "total_additions": 414,
+      "total_deletions": 19,
+      "accepted_lines": 395,
+      "overriden_lines": 0
+    },
+    "e94fa37ea79be0e0": {
+      "agent_id": {
+        "tool": "DeputyDev",
+        "id": "396227",
+        "model": "AUTO"
+      },
+      "human_author": "unknown",
+      "messages": [],
+      "total_additions": 4,
+      "total_deletions": 4,
+      "accepted_lines": 4,
+      "overriden_lines": 0
+    }
+  }
+}
