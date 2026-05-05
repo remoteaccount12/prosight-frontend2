@@ -1,0 +1,31 @@
+webassure/vector_db/databricks_client.py
+  a742eb7fffe4b2e3 5,392-393,398-400,402-403,414-415,420-422,424-425
+webassure/config/settings.py
+  a742eb7fffe4b2e3 35-36,106,108
+webassure/main.py
+  a742eb7fffe4b2e3 344,362,364,384,387-389,392-397,404,407-409
+webassure/vector_db/client.py
+  a742eb7fffe4b2e3 1-13,15-20
+webassure/entity_resolution.py
+  a742eb7fffe4b2e3 4,250,256
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.7",
+  "base_commit_sha": "55f3106adb142a52d68b9af3ae3fb882681514e1",
+  "prompts": {
+    "a742eb7fffe4b2e3": {
+      "agent_id": {
+        "tool": "DeputyDev",
+        "id": "398084",
+        "model": "AUTO"
+      },
+      "human_author": "unknown",
+      "messages": [],
+      "total_additions": 107,
+      "total_deletions": 655,
+      "accepted_lines": 69,
+      "overriden_lines": 0
+    }
+  }
+}

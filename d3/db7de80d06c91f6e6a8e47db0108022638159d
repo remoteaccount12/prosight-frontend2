@@ -1,0 +1,86 @@
+webassure/main.py
+  b32a7998eaa40d48 47-54,98-100,115-123,125,128,131,186-187,396,402,417-433
+webassure/embed_update/databricks_reader.py
+  9b47dcc62b4cb05d 2,30,38,74
+webassure/logger.py
+  9b47dcc62b4cb05d 65-125
+webassure/embed_update/sync_state.py
+  9b47dcc62b4cb05d 3,17,27,36,40,50,57,63,72,82,86
+webassure/embed_update/runner.py
+  9b47dcc62b4cb05d 1,40,98,100
+  ca88dcf9d899b645 7,11-38,42-83
+webassure/embed_update/processor.py
+  9b47dcc62b4cb05d 4,21,32,36,77
+webassure/embed_update/utils.py
+  9b47dcc62b4cb05d 12-13,38,44-45
+webassure/embed_update/pg_writer.py
+  9b47dcc62b4cb05d 43
+webassure/embed_update/collection_sync.py
+  9b47dcc62b4cb05d 2,10,17,21,34,36
+webassure/embed_update/config.py
+  9b47dcc62b4cb05d 115
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.0.24",
+  "base_commit_sha": "d3db7de80d06c91f6e6a8e47db0108022638159d",
+  "prompts": {
+    "9b47dcc62b4cb05d": {
+      "agent_id": {
+        "tool": "DeputyDev",
+        "id": "355674",
+        "model": "CLAUDE_4_POINT_5_SONNET"
+      },
+      "human_author": "unknown",
+      "messages": [
+        {
+          "type": "assistant",
+          "text": "Changes made via DeputyDev VS Code extension",
+          "timestamp": "2025-12-26T11:32:01.003Z"
+        }
+      ],
+      "total_additions": 1571,
+      "total_deletions": 34,
+      "accepted_lines": 1559,
+      "overriden_lines": 0
+    },
+    "b32a7998eaa40d48": {
+      "agent_id": {
+        "tool": "DeputyDev",
+        "id": "355632",
+        "model": "CLAUDE_4_POINT_5_SONNET"
+      },
+      "human_author": "unknown",
+      "messages": [
+        {
+          "type": "assistant",
+          "text": "Changes made via DeputyDev VS Code extension",
+          "timestamp": "2025-12-26T10:10:25.314Z"
+        }
+      ],
+      "total_additions": 93,
+      "total_deletions": 32,
+      "accepted_lines": 52,
+      "overriden_lines": 0
+    },
+    "ca88dcf9d899b645": {
+      "agent_id": {
+        "tool": "DeputyDev",
+        "id": "356074",
+        "model": "CLAUDE_4_POINT_5_SONNET"
+      },
+      "human_author": "unknown",
+      "messages": [
+        {
+          "type": "assistant",
+          "text": "Changes made via DeputyDev VS Code extension",
+          "timestamp": "2025-12-29T06:16:13.347Z"
+        }
+      ],
+      "total_additions": 1021,
+      "total_deletions": 14,
+      "accepted_lines": 1020,
+      "overriden_lines": 0
+    }
+  }
+}

@@ -1,0 +1,31 @@
+webassure/embed_update/collection_sync.py
+  ca88dcf9d899b645 10-11,13,16,19-21,24,28,35,38,40-41,45-47,49
+webassure/embed_update/runner.py
+  ca88dcf9d899b645 7,39-46,48-50,52-54,99-101,103,108-110,119-121
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.0.24",
+  "base_commit_sha": "36408857d6a27cf9f9b1a9b999a3129d16b9e2be",
+  "prompts": {
+    "ca88dcf9d899b645": {
+      "agent_id": {
+        "tool": "DeputyDev",
+        "id": "356074",
+        "model": "CLAUDE_4_POINT_5_SONNET"
+      },
+      "human_author": "unknown",
+      "messages": [
+        {
+          "type": "assistant",
+          "text": "Changes made via DeputyDev VS Code extension",
+          "timestamp": "2025-12-29T08:15:03.009Z"
+        }
+      ],
+      "total_additions": 55,
+      "total_deletions": 23,
+      "accepted_lines": 43,
+      "overriden_lines": 0
+    }
+  }
+}
