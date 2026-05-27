@@ -1,0 +1,78 @@
+src/components/ProsightSummaryView.jsx
+  7b3bb0011507c53a 51,75,116,119,195,204
+  1372f680685435ae 6,17-18,25-26,32-33,74,86-87,96,99-101,106-107
+  174e8244781356da 1-3,8-16,19-24,41-43,48-50,53-59,61-62,76-79,81-85,88-95,97-98,102-105,111-115,117,120-124,126-131,135-143,145-155,157-186,188-190,192-194,196-200,202-203,205-224
+docs/frontend_fix_spec.md
+  174e8244781356da 1-141
+src/components/RangeSummaryCard.jsx
+  174e8244781356da 1-512
+.claude/spec/summary-flock-feed.md
+  174e8244781356da 3,6-41
+  1372f680685435ae 1-2,4-5,42-321
+scripts/build_flock_view.py
+  174e8244781356da 1-601
+src/components/FlockDayCard.jsx
+  174e8244781356da 13,21,62,68,78,86-87,155-166,180,188-209,216-218,225-232,235-238,244-293,553
+  1372f680685435ae 1-12,14-20,22-36,38-61,63-67,69-77,79-85,294-301,314-318,320-322,326-344,364-459,468,481,494-496,498-506,510-515,521-552,554-562
+  7b3bb0011507c53a 37,319,345-363
+  1e7cc93e22f9a4ae 88-154,167-179,181-187,210-215,219-224,233-234,239-243,302-313,323-325,460-467,469-480,482-493,497,507-509,516-520
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.7",
+  "base_commit_sha": "920c3a2660b301026c17cd11bec5423e2fd31d32",
+  "prompts": {
+    "1372f680685435ae": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "856c6e70-272f-4b23-bb95-3ea66f358745",
+        "model": "claude-opus-4-7"
+      },
+      "human_author": "abhinavraj1510@gmail.com",
+      "messages": [],
+      "total_additions": 767,
+      "total_deletions": 0,
+      "accepted_lines": 571,
+      "overriden_lines": 0
+    },
+    "174e8244781356da": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "10fb7082-7cf7-4d59-8513-066f19a4b75e",
+        "model": "claude-opus-4-7"
+      },
+      "human_author": "abhinavraj1510@gmail.com",
+      "messages": [],
+      "total_additions": 1708,
+      "total_deletions": 1074,
+      "accepted_lines": 1555,
+      "overriden_lines": 0
+    },
+    "1e7cc93e22f9a4ae": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5fa339db-38a0-4527-98dc-242e6251f7e3",
+        "model": "claude-opus-4-7"
+      },
+      "human_author": "abhinavraj1510@gmail.com",
+      "messages": [],
+      "total_additions": 196,
+      "total_deletions": 60,
+      "accepted_lines": 174,
+      "overriden_lines": 0
+    },
+    "7b3bb0011507c53a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d2f8d145-e04f-41cd-8624-4d53a92cee77",
+        "model": "claude-opus-4-7"
+      },
+      "human_author": "abhinavraj1510@gmail.com",
+      "messages": [],
+      "total_additions": 215,
+      "total_deletions": 83,
+      "accepted_lines": 27,
+      "overriden_lines": 0
+    }
+  }
+}
